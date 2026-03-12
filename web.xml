@@ -1,0 +1,17 @@
+<web-app>
+
+  <servlet>
+    <servlet-name>student</servlet-name>
+    <servlet-class>servlet.StudentServlet</servlet-class>
+  </servlet>
+
+  <servlet-mapping>
+    <servlet-name>student</servlet-name>
+    <url-pattern>/student</url-pattern>
+  </servlet-mapping>
+
+  <welcome-file-list>
+    <welcome-file>index.jsp</welcome-file>
+  </welcome-file-list>
+
+</web-app>
